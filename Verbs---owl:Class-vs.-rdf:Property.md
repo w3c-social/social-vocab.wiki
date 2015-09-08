@@ -92,6 +92,11 @@ TODO
 ** !!! https://github.com/schemaorg/schemaorg/issues/137#issuecomment-56270890 (and Gregg's reply)
 * https://github.com/schemaorg/schemaorg/pull/514
 
+
+### xAPI
+xAPI community currently works on modeling verbs as instances of rdf:Property
+* http://xapi.vocab.pub/datasets/adl/verbs/
+
 ## see also
 
 * [Reification](http://www.w3.org/TR/rdf-schema/#ch_reificationvocab)

@@ -24,7 +24,7 @@ While AS 2.0 Vocabulary already defines **as:Follow**, we find need to add two a
 
 ### as:relationships
 
-While it provides way to *follow your nose* to collection of all objects of Type relationship, it doesn't provide way to filter by particular type of relationship. I will present later how defining of verbs as instances of rdf:Property can address this problem.
+While it provides way to *follow your nose* to collection of all objects with rdf:type including as:Relationship, it doesn't provide way to filter by particular type of relationship. I will present later how defining of verbs as instances of rdf:Property can address this problem.
 
 ## proposed alternative
 
@@ -51,6 +51,30 @@ in addition it provides easy 'dot notation' without [issues related to aliasing 
 
 #### qualified relations
 
+Defining **follow** verb as rdf:Property doesn't require defining additional properties like **as:isFollowing** and **as:isFollowedBy**. One can just use it as value of **as:relationship** and swap **as:object** and **as:subject** to use it in desired direction!
 
 #### collections
 
+Defining **follow** verb as rdf:Property allows reusing it in similar way as in qualified relations. For example in [ldp:DirectContainer](http://www.w3.org/TR/ldp/#ldpdc) as value of either *ldp:hasMemberRelation* or *ldp:isMemberOfRelation*
+
+*NOTE: since Social WG currently explores possibility of ignoring httpRange-14, I choose not to get into distinction between [ldp:DirectContainer](http://www.w3.org/TR/ldp/#ldpdc) and [ldp:IndirectContainer](http://www.w3.org/TR/ldp/#ldpic)!*
+
+##### filtering by verb
+Also we can use *follow your nose* approach by following *ldp:membershipResource* in reverse direction, instead of need to define new *as:relationships*. Thanks to [JSON-LD embedding](http://www.w3.org/TR/json-ld/#embedding) we can also **filter discover containers by verb** without need to retrieve them.
+
+list of people someone follows
+```js
+container['ldp:hasMemberRelation'].includes('follow')
+```
+
+list of people who follow someone
+```js
+container['ldp:isMemberOfRelation'].includes('follow')
+```
+
+##### activity counters
+
+TODO
+
+* https://github.com/schemaorg/schemaorg/issues/137
+* https://github.com/schemaorg/schemaorg/pull/514

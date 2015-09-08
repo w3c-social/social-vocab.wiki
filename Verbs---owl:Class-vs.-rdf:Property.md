@@ -30,9 +30,13 @@ While it provides way to *follow your nose* to collection of all objects with rd
 
 I propose defining verbs as instances of rdf:Property seeing many benefits to such approach.
 
+![direct relation](https://docs.google.com/drawings/d/1xcuJoZDrVmd3zGTIaxlMf1FQVoU0fKxpnzsvTHd3Ojo/pub?w=960&h=720)
+
 ### as:follow
 
 Used as value of *as:action* rather than *rdf:type*!
+
+![activity](https://docs.google.com/drawings/d/1Y3JwrP4ohpFUfFRzufzC0GDGdl3RgJwlk9it9D5KUXs/pub?w=960&h=720)
 
 #### filtering by verb
 
@@ -53,11 +57,19 @@ in addition it provides easy 'dot notation' without [issues related to aliasing 
 
 Defining **follow** verb as rdf:Property doesn't require defining additional properties like **as:isFollowing** and **as:isFollowedBy**. One can just use it as value of **as:relationship** and swap **as:object** and **as:subject** to use it in desired direction!
 
+![relationship](https://docs.google.com/drawings/d/1UT8vXtcsZ20KzrrxZor8NP_FfbQKzuHDaz8AYvv9Rr0/pub?w=960&h=720)
+![relationship reverse](https://docs.google.com/drawings/d/1DywlWRat6GN7PjC03H__7Y4SgbObNIs38IWFyS8mZNs/pub?w=960&h=720)
+
+
 #### collections
 
 Defining **follow** verb as rdf:Property allows reusing it in similar way as in qualified relations. For example in [ldp:DirectContainer](http://www.w3.org/TR/ldp/#ldpdc) as value of either *ldp:hasMemberRelation* or *ldp:isMemberOfRelation*
 
 *NOTE: since Social WG currently explores possibility of ignoring httpRange-14, I choose not to get into distinction between [ldp:DirectContainer](http://www.w3.org/TR/ldp/#ldpdc) and [ldp:IndirectContainer](http://www.w3.org/TR/ldp/#ldpic)!*
+
+![container](https://docs.google.com/drawings/d/1v5FmVAfuxbs_F0IvNH9qRgtxGnqJ1DUKSGmkgrD_sbo/pub?w=960&h=720)
+
+![container reverse](https://docs.google.com/drawings/d/16amASpXCdVsYIL_EAEfOteHKPGCCDQaW7GESbC_zqdE/pub?w=960&h=720)
 
 ##### filtering by verb
 Also we can use *follow your nose* approach by following *ldp:membershipResource* in reverse direction, instead of need to define new *as:relationships*. Thanks to [JSON-LD embedding](http://www.w3.org/TR/json-ld/#embedding) we can also **filter discover containers by verb** without need to retrieve them.
@@ -87,3 +99,8 @@ TODO
 * Linked Data Paterns
 ** [Qualified Relation](http://patterns.dataincubator.org/book/qualified-relation.html)
 ** [N-ary Relation](http://patterns.dataincubator.org/book/nary-relation.html)
+
+### misc
+
+![reification](https://docs.google.com/drawings/d/1FrjE9XW8QUJOrcVHK6_eTsysPFNdBtRsTnjCKbBEEyI/pub?w=960&h=720)
+![link](https://docs.google.com/drawings/d/1TAgZjj44wCA0yfkuWx7S4w5AJwPie1walPinm0QhVhk/pub?w=960&h=720)

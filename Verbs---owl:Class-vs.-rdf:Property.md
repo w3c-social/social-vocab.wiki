@@ -77,4 +77,5 @@ container['ldp:isMemberOfRelation'].includes('follow')
 TODO
 
 * https://github.com/schemaorg/schemaorg/issues/137
+** !!! https://github.com/schemaorg/schemaorg/issues/137#issuecomment-56270890 (and Gregg's reply)
 * https://github.com/schemaorg/schemaorg/pull/514

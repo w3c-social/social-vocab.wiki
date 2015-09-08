@@ -79,3 +79,11 @@ TODO
 * https://github.com/schemaorg/schemaorg/issues/137
 ** !!! https://github.com/schemaorg/schemaorg/issues/137#issuecomment-56270890 (and Gregg's reply)
 * https://github.com/schemaorg/schemaorg/pull/514
+
+## see also
+
+* [Reification](http://www.w3.org/TR/rdf-schema/#ch_reificationvocab)
+* [Defining N-ary Relations on the Semantic Web](http://www.w3.org/TR/swbp-n-aryRelations/)
+* Linked Data Paterns
+** [Qualified Relation](http://patterns.dataincubator.org/book/qualified-relation.html)
+** [N-ary Relation](http://patterns.dataincubator.org/book/nary-relation.html)

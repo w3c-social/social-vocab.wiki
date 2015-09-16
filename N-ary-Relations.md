@@ -21,3 +21,7 @@
 
 * Role
 * Offer / Demand
+
+## vcard
+
+* http://www.w3.org/TR/vcard-rdf/#Mapping

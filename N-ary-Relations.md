@@ -1,5 +1,8 @@
 [Defining N-ary Relations on the Semantic Web](http://www.w3.org/TR/swbp-n-aryRelations/) *(W3C Working Group Note 12 April 2006)*
 
+## prov
+
+* http://www.w3.org/TR/prov-o/#description-qualified-terms
 ## as
 
 * Activity

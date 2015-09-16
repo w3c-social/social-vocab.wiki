@@ -3,6 +3,7 @@
 ## prov
 
 * http://www.w3.org/TR/prov-o/#description-qualified-terms
+
 ## as
 
 * Activity

@@ -19,8 +19,10 @@
 
 ## schema
 
-* Role
-* Offer / Demand
+* [Role](http://schema.org/Role)
+* [Offer](http://schema.org/Offer) / [Demand](http://schema.org/Demand)
+* [ProgramMembership](http://schema.org/ProgramMembership)
+* [Action](http://schema.org/Action)
 
 ## vcard
 
